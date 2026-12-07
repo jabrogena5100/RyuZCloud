@@ -1,0 +1,951 @@
+{
+  "base": "https://ryuzcloud.com",
+  "date": "2026-11-26T19:48:25.338Z",
+  "runs": 3,
+  "lighthouse": "13.6.0",
+  "chromium": "chromium-1255",
+  "throttling": "simulate (Lighthouse defaults)",
+  "results": {
+    "mobile /": {
+      "performance": {
+        "median": 86,
+        "min": 80,
+        "max": 88
+      },
+      "accessibility": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "best_practices": {
+        "median": 96,
+        "min": 96,
+        "max": 96
+      },
+      "seo": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "fcp_ms": {
+        "median": 845,
+        "min": 828,
+        "max": 1028
+      },
+      "lcp_ms": {
+        "median": 3323,
+        "min": 3317,
+        "max": 4209
+      },
+      "tbt_ms": {
+        "median": 271,
+        "min": 241,
+        "max": 275
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "si_ms": {
+        "median": 2151,
+        "min": 1838,
+        "max": 2839
+      },
+      "transfer_bytes": {
+        "median": 3177969,
+        "min": 3177870,
+        "max": 3180722
+      },
+      "runtime_errors": [],
+      "samples": [
+        {
+          "performance": 80,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 1028,
+          "lcp_ms": 4209,
+          "tbt_ms": 271,
+          "cls": 0,
+          "si_ms": 2839,
+          "transfer_bytes": 3180722,
+          "runtime_error": null
+        },
+        {
+          "performance": 86,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 828,
+          "lcp_ms": 3317,
+          "tbt_ms": 275,
+          "cls": 0,
+          "si_ms": 2151,
+          "transfer_bytes": 3177969,
+          "runtime_error": null
+        },
+        {
+          "performance": 88,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 845,
+          "lcp_ms": 3323,
+          "tbt_ms": 241,
+          "cls": 0,
+          "si_ms": 1838,
+          "transfer_bytes": 3177870,
+          "runtime_error": null
+        }
+      ]
+    },
+    "desktop /": {
+      "performance": {
+        "median": 99,
+        "min": 98,
+        "max": 99
+      },
+      "accessibility": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "best_practices": {
+        "median": 96,
+        "min": 96,
+        "max": 96
+      },
+      "seo": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "fcp_ms": {
+        "median": 293,
+        "min": 291,
+        "max": 294
+      },
+      "lcp_ms": {
+        "median": 892,
+        "min": 880,
+        "max": 997
+      },
+      "tbt_ms": {
+        "median": 3,
+        "min": 3,
+        "max": 23
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "si_ms": {
+        "median": 987,
+        "min": 866,
+        "max": 999
+      },
+      "transfer_bytes": {
+        "median": 3277056,
+        "min": 3276830,
+        "max": 3309575
+      },
+      "runtime_errors": [],
+      "samples": [
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 291,
+          "lcp_ms": 880,
+          "tbt_ms": 23,
+          "cls": 0,
+          "si_ms": 999,
+          "transfer_bytes": 3309575,
+          "runtime_error": null
+        },
+        {
+          "performance": 98,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 293,
+          "lcp_ms": 997,
+          "tbt_ms": 3,
+          "cls": 0,
+          "si_ms": 987,
+          "transfer_bytes": 3277056,
+          "runtime_error": null
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 294,
+          "lcp_ms": 892,
+          "tbt_ms": 3,
+          "cls": 0,
+          "si_ms": 866,
+          "transfer_bytes": 3276830,
+          "runtime_error": null
+        }
+      ]
+    },
+    "mobile /login": {
+      "performance": {
+        "median": 97,
+        "min": 96,
+        "max": 99
+      },
+      "accessibility": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "best_practices": {
+        "median": 96,
+        "min": 96,
+        "max": 96
+      },
+      "seo": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "fcp_ms": {
+        "median": 848,
+        "min": 841,
+        "max": 863
+      },
+      "lcp_ms": {
+        "median": 848,
+        "min": 841,
+        "max": 863
+      },
+      "tbt_ms": {
+        "median": 202,
+        "min": 131,
+        "max": 222
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "si_ms": {
+        "median": 991,
+        "min": 863,
+        "max": 993
+      },
+      "transfer_bytes": {
+        "median": 720280,
+        "min": 720223,
+        "max": 720286
+      },
+      "runtime_errors": [],
+      "samples": [
+        {
+          "performance": 96,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 841,
+          "lcp_ms": 841,
+          "tbt_ms": 222,
+          "cls": 0,
+          "si_ms": 991,
+          "transfer_bytes": 720286,
+          "runtime_error": null
+        },
+        {
+          "performance": 97,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 848,
+          "lcp_ms": 848,
+          "tbt_ms": 202,
+          "cls": 0,
+          "si_ms": 993,
+          "transfer_bytes": 720280,
+          "runtime_error": null
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 863,
+          "lcp_ms": 863,
+          "tbt_ms": 131,
+          "cls": 0,
+          "si_ms": 863,
+          "transfer_bytes": 720223,
+          "runtime_error": null
+        }
+      ]
+    },
+    "desktop /login": {
+      "performance": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "accessibility": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "best_practices": {
+        "median": 96,
+        "min": 96,
+        "max": 96
+      },
+      "seo": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "fcp_ms": {
+        "median": 336,
+        "min": 295,
+        "max": 405
+      },
+      "lcp_ms": {
+        "median": 336,
+        "min": 295,
+        "max": 405
+      },
+      "tbt_ms": {
+        "median": 39,
+        "min": 26,
+        "max": 45
+      },
+      "cls": {
+        "median": 0.001,
+        "min": 0.001,
+        "max": 0.003
+      },
+      "si_ms": {
+        "median": 468,
+        "min": 443,
+        "max": 564
+      },
+      "transfer_bytes": {
+        "median": 876733,
+        "min": 876711,
+        "max": 876744
+      },
+      "runtime_errors": [],
+      "samples": [
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 336,
+          "lcp_ms": 336,
+          "tbt_ms": 39,
+          "cls": 0.001,
+          "si_ms": 468,
+          "transfer_bytes": 876711,
+          "runtime_error": null
+        },
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 405,
+          "lcp_ms": 405,
+          "tbt_ms": 45,
+          "cls": 0.003,
+          "si_ms": 564,
+          "transfer_bytes": 876744,
+          "runtime_error": null
+        },
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 295,
+          "lcp_ms": 295,
+          "tbt_ms": 26,
+          "cls": 0.001,
+          "si_ms": 443,
+          "transfer_bytes": 876733,
+          "runtime_error": null
+        }
+      ]
+    },
+    "mobile /credits": {
+      "performance": {
+        "median": 87,
+        "min": 80,
+        "max": 96
+      },
+      "accessibility": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "best_practices": {
+        "median": 96,
+        "min": 96,
+        "max": 96
+      },
+      "seo": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "fcp_ms": {
+        "median": 974,
+        "min": 974,
+        "max": 1039
+      },
+      "lcp_ms": {
+        "median": 974,
+        "min": 974,
+        "max": 1039
+      },
+      "tbt_ms": {
+        "median": 526,
+        "min": 245,
+        "max": 883
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "si_ms": {
+        "median": 1208,
+        "min": 974,
+        "max": 1233
+      },
+      "transfer_bytes": {
+        "median": 307462,
+        "min": 307440,
+        "max": 307462
+      },
+      "runtime_errors": [],
+      "samples": [
+        {
+          "performance": 87,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 974,
+          "lcp_ms": 974,
+          "tbt_ms": 526,
+          "cls": 0,
+          "si_ms": 1233,
+          "transfer_bytes": 307462,
+          "runtime_error": null
+        },
+        {
+          "performance": 80,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 1039,
+          "lcp_ms": 1039,
+          "tbt_ms": 883,
+          "cls": 0,
+          "si_ms": 1208,
+          "transfer_bytes": 307462,
+          "runtime_error": null
+        },
+        {
+          "performance": 96,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 974,
+          "lcp_ms": 974,
+          "tbt_ms": 245,
+          "cls": 0,
+          "si_ms": 974,
+          "transfer_bytes": 307440,
+          "runtime_error": null
+        }
+      ]
+    },
+    "desktop /credits": {
+      "performance": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "accessibility": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "best_practices": {
+        "median": 96,
+        "min": 96,
+        "max": 96
+      },
+      "seo": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "fcp_ms": {
+        "median": 319,
+        "min": 269,
+        "max": 321
+      },
+      "lcp_ms": {
+        "median": 319,
+        "min": 269,
+        "max": 321
+      },
+      "tbt_ms": {
+        "median": 13,
+        "min": 6,
+        "max": 60
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "si_ms": {
+        "median": 479,
+        "min": 369,
+        "max": 703
+      },
+      "transfer_bytes": {
+        "median": 307449,
+        "min": 307435,
+        "max": 307468
+      },
+      "runtime_errors": [],
+      "samples": [
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 319,
+          "lcp_ms": 319,
+          "tbt_ms": 13,
+          "cls": 0,
+          "si_ms": 369,
+          "transfer_bytes": 307449,
+          "runtime_error": null
+        },
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 269,
+          "lcp_ms": 269,
+          "tbt_ms": 60,
+          "cls": 0,
+          "si_ms": 703,
+          "transfer_bytes": 307468,
+          "runtime_error": null
+        },
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 321,
+          "lcp_ms": 321,
+          "tbt_ms": 6,
+          "cls": 0,
+          "si_ms": 479,
+          "transfer_bytes": 307435,
+          "runtime_error": null
+        }
+      ]
+    },
+    "mobile /collections": {
+      "performance": {
+        "median": 88,
+        "min": 88,
+        "max": 91
+      },
+      "accessibility": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "best_practices": {
+        "median": 96,
+        "min": 96,
+        "max": 96
+      },
+      "seo": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "fcp_ms": {
+        "median": 851,
+        "min": 843,
+        "max": 870
+      },
+      "lcp_ms": {
+        "median": 3409,
+        "min": 3160,
+        "max": 3429
+      },
+      "tbt_ms": {
+        "median": 204,
+        "min": 156,
+        "max": 210
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "si_ms": {
+        "median": 1216,
+        "min": 1065,
+        "max": 1236
+      },
+      "transfer_bytes": {
+        "median": 467887,
+        "min": 467862,
+        "max": 468048
+      },
+      "runtime_errors": [],
+      "samples": [
+        {
+          "performance": 88,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 851,
+          "lcp_ms": 3429,
+          "tbt_ms": 204,
+          "cls": 0,
+          "si_ms": 1236,
+          "transfer_bytes": 468048,
+          "runtime_error": null
+        },
+        {
+          "performance": 91,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 843,
+          "lcp_ms": 3160,
+          "tbt_ms": 156,
+          "cls": 0,
+          "si_ms": 1065,
+          "transfer_bytes": 467887,
+          "runtime_error": null
+        },
+        {
+          "performance": 88,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 870,
+          "lcp_ms": 3409,
+          "tbt_ms": 210,
+          "cls": 0,
+          "si_ms": 1216,
+          "transfer_bytes": 467862,
+          "runtime_error": null
+        }
+      ]
+    },
+    "desktop /collections": {
+      "performance": {
+        "median": 100,
+        "min": 99,
+        "max": 100
+      },
+      "accessibility": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "best_practices": {
+        "median": 96,
+        "min": 96,
+        "max": 96
+      },
+      "seo": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "fcp_ms": {
+        "median": 291,
+        "min": 286,
+        "max": 299
+      },
+      "lcp_ms": {
+        "median": 799,
+        "min": 794,
+        "max": 822
+      },
+      "tbt_ms": {
+        "median": 14,
+        "min": 9,
+        "max": 29
+      },
+      "cls": {
+        "median": 0.017,
+        "min": 0.017,
+        "max": 0.019
+      },
+      "si_ms": {
+        "median": 441,
+        "min": 416,
+        "max": 474
+      },
+      "transfer_bytes": {
+        "median": 475498,
+        "min": 475459,
+        "max": 475504
+      },
+      "runtime_errors": [],
+      "samples": [
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 286,
+          "lcp_ms": 799,
+          "tbt_ms": 14,
+          "cls": 0.019,
+          "si_ms": 474,
+          "transfer_bytes": 475459,
+          "runtime_error": null
+        },
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 291,
+          "lcp_ms": 794,
+          "tbt_ms": 9,
+          "cls": 0.017,
+          "si_ms": 416,
+          "transfer_bytes": 475498,
+          "runtime_error": null
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 299,
+          "lcp_ms": 822,
+          "tbt_ms": 29,
+          "cls": 0.017,
+          "si_ms": 441,
+          "transfer_bytes": 475504,
+          "runtime_error": null
+        }
+      ]
+    },
+    "mobile /watch/56fd0ab5-41b3-4eb9-bd70-30ef8e0d3a18": {
+      "performance": {
+        "median": 91,
+        "min": 90,
+        "max": 92
+      },
+      "accessibility": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "best_practices": {
+        "median": 96,
+        "min": 96,
+        "max": 96
+      },
+      "seo": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "fcp_ms": {
+        "median": 840,
+        "min": 839,
+        "max": 843
+      },
+      "lcp_ms": {
+        "median": 3208,
+        "min": 3162,
+        "max": 3302
+      },
+      "tbt_ms": {
+        "median": 154,
+        "min": 149,
+        "max": 162
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "si_ms": {
+        "median": 1147,
+        "min": 1120,
+        "max": 1405
+      },
+      "transfer_bytes": {
+        "median": 2651692,
+        "min": 2651671,
+        "max": 2652306
+      },
+      "runtime_errors": [],
+      "samples": [
+        {
+          "performance": 90,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 839,
+          "lcp_ms": 3302,
+          "tbt_ms": 162,
+          "cls": 0,
+          "si_ms": 1405,
+          "transfer_bytes": 2652306,
+          "runtime_error": null
+        },
+        {
+          "performance": 92,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 840,
+          "lcp_ms": 3208,
+          "tbt_ms": 149,
+          "cls": 0,
+          "si_ms": 1120,
+          "transfer_bytes": 2651671,
+          "runtime_error": null
+        },
+        {
+          "performance": 91,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 843,
+          "lcp_ms": 3162,
+          "tbt_ms": 154,
+          "cls": 0,
+          "si_ms": 1147,
+          "transfer_bytes": 2651692,
+          "runtime_error": null
+        }
+      ]
+    },
+    "desktop /watch/56fd0ab5-41b3-4eb9-bd70-30ef8e0d3a18": {
+      "performance": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "accessibility": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "best_practices": {
+        "median": 96,
+        "min": 96,
+        "max": 96
+      },
+      "seo": {
+        "median": 100,
+        "min": 100,
+        "max": 100
+      },
+      "fcp_ms": {
+        "median": 286,
+        "min": 285,
+        "max": 289
+      },
+      "lcp_ms": {
+        "median": 786,
+        "min": 773,
+        "max": 800
+      },
+      "tbt_ms": {
+        "median": 35,
+        "min": 19,
+        "max": 39
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "si_ms": {
+        "median": 551,
+        "min": 550,
+        "max": 573
+      },
+      "transfer_bytes": {
+        "median": 2651570,
+        "min": 1516180,
+        "max": 2651717
+      },
+      "runtime_errors": [],
+      "samples": [
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 289,
+          "lcp_ms": 773,
+          "tbt_ms": 19,
+          "cls": 0,
+          "si_ms": 573,
+          "transfer_bytes": 1516180,
+          "runtime_error": null
+        },
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 285,
+          "lcp_ms": 786,
+          "tbt_ms": 35,
+          "cls": 0,
+          "si_ms": 550,
+          "transfer_bytes": 2651717,
+          "runtime_error": null
+        },
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "best_practices": 96,
+          "seo": 100,
+          "fcp_ms": 286,
+          "lcp_ms": 800,
+          "tbt_ms": 39,
+          "cls": 0,
+          "si_ms": 551,
+          "transfer_bytes": 2651570,
+          "runtime_error": null
+        }
+      ]
+    }
+  },
+  "skipped": []
+}

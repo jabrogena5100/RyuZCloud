@@ -198,9 +198,10 @@ tf init -backend-config=backend.hcl
 tf plan -out=tfplan
 ```
 
-**Expect:** `Plan: 111 to add, 0 to change, 0 to destroy` with `github_repository` unset (2026-11-26, metrics row C1b).
-The 2026-11-14 plan for the old `ryucloud.link` setup showed 115; the difference was not broken down. Any `to destroy` on
-an empty state means the state is not empty: stop and run `tf state list`.
+**Expect:** `Plan: 115 to add, 0 to change, 0 to destroy` from an empty state with `github_repository` unset. On
+2026-11-26 the plan showed 111 because stage A's 4 resources (2 certificates, 2 validations) were already applied
+(metrics row C1b); 111 + 4 = 115, the same as the 2026-11-14 plan. Any `to destroy` on an empty state means the state
+is not empty: stop and run `tf state list`.
 
 Do not apply this saved plan yet. Apply it in the stages below.
 
@@ -300,14 +301,22 @@ The `docker login` stores a registry token in `~/.docker/config.json`. Run `dock
 cd ~/projects/RyuZCloud
 aws login --profile ryucloud --remote
 CLUSTER="$(tf -chdir=infra/terraform output -raw ecs_cluster)"
+echo "TAG=$TAG PREFIX=$PREFIX REGISTRY=$REGISTRY CLUSTER=$CLUSTER"   # none may be empty (new shell? redo 2.5's variables)
+aws secretsmanager describe-secret --secret-id "$(tf -chdir=infra/terraform output -raw cloudfront_private_key_secret)" \
+  --query 'length(VersionIdsToStages || `{}`)' --output text          # 1, not 0: else store the signing key (2.4) first
 mark "migrate start"
-scripts/aws-roll-service.sh "$CLUSTER" - "$PREFIX-migrate" migrate "$REGISTRY/$PREFIX/api:$TAG"
-scripts/aws-run-migrations.sh                       # prints "Migrations applied."
-scripts/aws-roll-service.sh "$CLUSTER" api      "$PREFIX-api"      api      "$REGISTRY/$PREFIX/api:$TAG"
-scripts/aws-roll-service.sh "$CLUSTER" worker   "$PREFIX-worker"   worker   "$REGISTRY/$PREFIX/worker:$TAG"
-scripts/aws-roll-service.sh "$CLUSTER" frontend "$PREFIX-frontend" frontend "$REGISTRY/$PREFIX/frontend:$TAG"
-mark "migrate done"
+scripts/aws-roll-service.sh "$CLUSTER" - "$PREFIX-migrate" migrate "$REGISTRY/$PREFIX/api:$TAG" \
+&& scripts/aws-run-migrations.sh \
+&& mark "migrate done" \
+&& scripts/aws-roll-service.sh "$CLUSTER" api      "$PREFIX-api"      api      "$REGISTRY/$PREFIX/api:$TAG" \
+&& scripts/aws-roll-service.sh "$CLUSTER" worker   "$PREFIX-worker"   worker   "$REGISTRY/$PREFIX/worker:$TAG" \
+&& scripts/aws-roll-service.sh "$CLUSTER" frontend "$PREFIX-frontend" frontend "$REGISTRY/$PREFIX/frontend:$TAG" \
+&& mark "services rolled"
 ```
+
+The steps are chained with `&&` so that a failure stops the chain and no "done" mark is written. On 2026-11-26 the
+unchained version wrote `migrate done` although the migrate task had failed to pull `:bootstrap` (User-reported).
+`aws-run-migrations.sh` must print `Migrations applied.`
 
 Then turn the services on:
 
@@ -321,6 +330,8 @@ tf plan -out=tfplan
 **Expect:** `Plan: 0 to add, 3 to change, 0 to destroy.` That is `desired_count` 0 → 1 on `api`, `frontend` and `worker`.
 This is derived from `ecs.tf`, not from a recorded run. The services ignore `task_definition` changes, so the image roll in
 2.6 does not appear here. Anything else in the plan means drift: read it before applying.
+On 2026-11-26 the apply instead reported `0 added, 1 changed` (only `aws_db_parameter_group.main`), and the services
+already had desired count 1 (User-reported; the cause was not established).
 
 ```bash
 tf apply tfplan
@@ -339,7 +350,7 @@ curl -fsS "$APP/api/v1/health/ready"; echo  # includes "schema_version"
 curl -sI "$APP/" | head -1                  # HTTP/2 200
 curl -sI "http://${APP#https://}/" | head -1   # 301 (redirect to HTTPS)
 curl -sI "$MEDIA/videos/x/hls/master.m3u8" | head -1                              # 403: no signed cookie
-curl -sI "https://$BUCKET.s3.amazonaws.com/videos/x/hls/master.m3u8" | head -1    # 403: bucket is private
+curl -sI "https://$BUCKET.s3.${AWS_REGION}.amazonaws.com/videos/x/hls/master.m3u8" | head -1    # 403: bucket is private
 aws ecs describe-services --cluster "$CLUSTER" --services api frontend worker \
   --query 'services[].[serviceName,runningCount,desiredCount]' --output table    # 1 1 for each
 ```

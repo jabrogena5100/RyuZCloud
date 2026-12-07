@@ -196,7 +196,7 @@ Then prove media is private:
 MEDIA=$(tf -chdir=infra/terraform output -raw media_url)
 curl -sI "$MEDIA/videos/anything/hls/master.m3u8" | head -1       # HTTP/2 403 (no signature)
 BUCKET=$(tf -chdir=infra/terraform output -raw media_bucket)
-curl -sI "https://$BUCKET.s3.amazonaws.com/videos/anything/hls/master.m3u8" | head -1   # 403 (bucket is private)
+curl -sI "https://$BUCKET.s3.${AWS_REGION}.amazonaws.com/videos/anything/hls/master.m3u8" | head -1   # 403 (bucket is private)
 ```
 
 In the browser dev tools (Application → Cookies) you should see three `CloudFront-*` cookies for the video, and the

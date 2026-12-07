@@ -1,0 +1,8 @@
+date_utc: 2026-11-26T19:46:10Z
+base: https://ryuzcloud.com
+local_commit: 753d9edc43d8e1662a9566a36389943de976b909
+api_health: {"status":"ok","version":"0.4.0"}
+node: v22.22.1
+cpu: AMD Ryzen AI 5 340 w/ Radeon 840M x 4
+library: {"videos":40,"total_seconds":971,"renditions":80,"hls_bytes":288742062,"jobs_succeeded":40,"jobs_retried":0,"median_processing_ratio":1.3168116875}
+curl_timing: dns 0.023736s connect 0.096652s tls 0.180156s ttfb 0.345745s

@@ -1,0 +1,786 @@
+{
+  "summary": {
+    "date": "2026-11-26",
+    "api_host": "ryuzcloud.com",
+    "clips_uploaded": 40,
+    "clips_ready": 40,
+    "clips_failed": 0,
+    "clips_retried": 0,
+    "footage_seconds": 971,
+    "seed_wall_seconds_this_run": 1765.5,
+    "original_bytes": 430635085,
+    "hls_bytes": 288742062,
+    "hls_to_original_ratio": 0.671,
+    "upload_put_seconds_total": 1706.1,
+    "upload_mbit_per_s": 2.0,
+    "realtime_factor": {
+      "definition": "worker job wall time (first claim to finish: download, probe, all renditions, thumbnail, upload) / clip duration",
+      "n": 40,
+      "median": 1.317,
+      "min": 0.478,
+      "max": 5.072
+    }
+  },
+  "clips": {
+    "commons:File:Une plage à Miami Beach (Floride) en février 2022.webm": {
+      "video_id": "70677316-07e9-4201-9e0f-e3d2cbeb529e",
+      "size_bytes": 15305454,
+      "put_seconds": 63.383,
+      "upload_started": "2026-11-26T19:13:13+00:00",
+      "upload_completed": "2026-11-26T19:14:17+00:00",
+      "status": "ready",
+      "duration_seconds": 22,
+      "job_started": "2026-11-26T19:14:17.223567Z",
+      "job_finished": "2026-11-26T19:15:23.222503Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 12520014,
+      "job_seconds": 65.999,
+      "realtime_factor": 3.0
+    },
+    "commons:File:Unfinished hotel on east coast of Kalem Island.webm": {
+      "video_id": "94502dbc-1b34-43ce-922c-8eabc198502e",
+      "size_bytes": 10768401,
+      "put_seconds": 48.601,
+      "upload_started": "2026-11-26T19:14:17+00:00",
+      "upload_completed": "2026-11-26T19:15:07+00:00",
+      "status": "ready",
+      "duration_seconds": 26,
+      "job_started": "2026-11-26T19:15:23.265596Z",
+      "job_finished": "2026-11-26T19:15:58.910122Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 14076528,
+      "job_seconds": 35.645,
+      "realtime_factor": 1.371
+    },
+    "pixabay:365737": {
+      "video_id": "4c7af35c-dd9e-4607-afda-7a518c569ca0",
+      "size_bytes": 40426613,
+      "put_seconds": 158.721,
+      "upload_started": "2026-11-26T19:16:10+00:00",
+      "upload_completed": "2026-11-26T19:18:50+00:00",
+      "status": "ready",
+      "duration_seconds": 60,
+      "job_started": "2026-11-26T19:18:50.116277Z",
+      "job_finished": "2026-11-26T19:20:09.982114Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 31421154,
+      "job_seconds": 79.866,
+      "realtime_factor": 1.331
+    },
+    "pixabay:388064": {
+      "video_id": "869696aa-3ddb-4d57-bf79-302aba1d9006",
+      "size_bytes": 16038944,
+      "put_seconds": 61.931,
+      "upload_started": "2026-11-26T19:18:50+00:00",
+      "upload_completed": "2026-11-26T19:19:53+00:00",
+      "status": "ready",
+      "duration_seconds": 24,
+      "job_started": "2026-11-26T19:20:10.031Z",
+      "job_finished": "2026-11-26T19:20:41.338697Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 12643530,
+      "job_seconds": 31.308,
+      "realtime_factor": 1.304
+    },
+    "commons:File:2020-10-13 - Artemis I Core Stage On B-Stand At Night 4K Timelapse (738733679097).webm": {
+      "video_id": "0e6a74b9-dc86-4ae7-9bd6-0b662806338b",
+      "size_bytes": 13061539,
+      "put_seconds": 50.978,
+      "upload_started": "2026-11-26T19:19:53+00:00",
+      "upload_completed": "2026-11-26T19:20:45+00:00",
+      "status": "ready",
+      "duration_seconds": 20,
+      "job_started": "2026-11-26T19:20:44.969005Z",
+      "job_finished": "2026-11-26T19:21:20.205684Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 5213958,
+      "job_seconds": 35.237,
+      "realtime_factor": 1.762
+    },
+    "commons:File:Dusk to night at Joshua Tree (30497809811).webm": {
+      "video_id": "804df77d-2464-418a-8f44-8d84e6c345ec",
+      "size_bytes": 6458966,
+      "put_seconds": 26.694,
+      "upload_started": "2026-11-26T19:20:45+00:00",
+      "upload_completed": "2026-11-26T19:21:12+00:00",
+      "status": "ready",
+      "duration_seconds": 23,
+      "job_started": "2026-11-26T19:21:20.240845Z",
+      "job_finished": "2026-11-26T19:21:42.232529Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 2856062,
+      "job_seconds": 21.992,
+      "realtime_factor": 0.956
+    },
+    "pixabay:130331": {
+      "video_id": "66bfb3fc-aabe-4f28-a671-f26dd8f9e9ba",
+      "size_bytes": 6245375,
+      "put_seconds": 25.731,
+      "upload_started": "2026-11-26T19:21:12+00:00",
+      "upload_completed": "2026-11-26T19:21:39+00:00",
+      "status": "ready",
+      "duration_seconds": 30,
+      "job_started": "2026-11-26T19:21:42.26211Z",
+      "job_finished": "2026-11-26T19:22:13.217143Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 4996316,
+      "job_seconds": 30.955,
+      "realtime_factor": 1.032
+    },
+    "pixabay:344181": {
+      "video_id": "17a1dae5-4c1c-4d96-aca3-d4974f8cea06",
+      "size_bytes": 8697915,
+      "put_seconds": 35.306,
+      "upload_started": "2026-11-26T19:21:39+00:00",
+      "upload_completed": "2026-11-26T19:22:16+00:00",
+      "status": "ready",
+      "duration_seconds": 8,
+      "job_started": "2026-11-26T19:22:15.668426Z",
+      "job_finished": "2026-11-26T19:22:27.445134Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 3230622,
+      "job_seconds": 11.777,
+      "realtime_factor": 1.472
+    },
+    "pixabay:130330": {
+      "video_id": "1db76d7a-3490-41f3-842b-b8fea1d5fb39",
+      "size_bytes": 7174056,
+      "put_seconds": 28.398,
+      "upload_started": "2026-11-26T19:22:16+00:00",
+      "upload_completed": "2026-11-26T19:22:45+00:00",
+      "status": "ready",
+      "duration_seconds": 37,
+      "job_started": "2026-11-26T19:22:45.122365Z",
+      "job_finished": "2026-11-26T19:23:19.82767Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 5906548,
+      "job_seconds": 34.705,
+      "realtime_factor": 0.938
+    },
+    "pixabay:361362": {
+      "video_id": "f7928b7b-31bb-4188-9df9-8bf97c02bded",
+      "size_bytes": 5940967,
+      "put_seconds": 24.021,
+      "upload_started": "2026-11-26T19:22:45+00:00",
+      "upload_completed": "2026-11-26T19:23:10+00:00",
+      "status": "ready",
+      "duration_seconds": 16,
+      "job_started": "2026-11-26T19:23:19.861183Z",
+      "job_finished": "2026-11-26T19:23:41.127359Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 2436948,
+      "job_seconds": 21.266,
+      "realtime_factor": 1.329
+    },
+    "pixabay:22555": {
+      "video_id": "b5446faf-170c-4be6-bc8e-895f612839e9",
+      "size_bytes": 4312379,
+      "put_seconds": 17.609,
+      "upload_started": "2026-11-26T19:23:10+00:00",
+      "upload_completed": "2026-11-26T19:23:29+00:00",
+      "status": "ready",
+      "duration_seconds": 17,
+      "job_started": "2026-11-26T19:23:41.161702Z",
+      "job_finished": "2026-11-26T19:23:58.648747Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 2536964,
+      "job_seconds": 17.487,
+      "realtime_factor": 1.029
+    },
+    "pixabay:1844": {
+      "video_id": "2649fdc1-fe1f-4839-a5b4-6fc401939555",
+      "size_bytes": 7418875,
+      "put_seconds": 30.144,
+      "upload_started": "2026-11-26T19:23:29+00:00",
+      "upload_completed": "2026-11-26T19:24:00+00:00",
+      "status": "ready",
+      "duration_seconds": 28,
+      "job_started": "2026-11-26T19:24:00.300382Z",
+      "job_finished": "2026-11-26T19:24:29.0445Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 4854188,
+      "job_seconds": 28.744,
+      "realtime_factor": 1.027
+    },
+    "pixabay:13441": {
+      "video_id": "b21bf807-e3eb-46c9-8099-5607e4c14065",
+      "size_bytes": 5959882,
+      "put_seconds": 24.698,
+      "upload_started": "2026-11-26T19:24:00+00:00",
+      "upload_completed": "2026-11-26T19:24:26+00:00",
+      "status": "ready",
+      "duration_seconds": 27,
+      "job_started": "2026-11-26T19:24:29.102144Z",
+      "job_finished": "2026-11-26T19:24:48.15785Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 5128668,
+      "job_seconds": 19.056,
+      "realtime_factor": 0.706
+    },
+    "pixabay:212404": {
+      "video_id": "78b8cc4b-030b-4a9f-b635-0a7d768d3619",
+      "size_bytes": 8701354,
+      "put_seconds": 35.467,
+      "upload_started": "2026-11-26T19:24:26+00:00",
+      "upload_completed": "2026-11-26T19:25:02+00:00",
+      "status": "ready",
+      "duration_seconds": 12,
+      "job_started": "2026-11-26T19:25:02.511547Z",
+      "job_finished": "2026-11-26T19:25:22.339626Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 6707180,
+      "job_seconds": 19.828,
+      "realtime_factor": 1.652
+    },
+    "pixabay:58580": {
+      "video_id": "e4862159-44d9-4930-bc40-d5630d6d8323",
+      "size_bytes": 10436133,
+      "put_seconds": 42.697,
+      "upload_started": "2026-11-26T19:25:02+00:00",
+      "upload_completed": "2026-11-26T19:25:46+00:00",
+      "status": "ready",
+      "duration_seconds": 27,
+      "job_started": "2026-11-26T19:25:46.166153Z",
+      "job_finished": "2026-11-26T19:26:11.429037Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 13869164,
+      "job_seconds": 25.263,
+      "realtime_factor": 0.936
+    },
+    "pixabay:44703": {
+      "video_id": "1e3655ed-3d58-4bb7-84a0-0d50163cb2fa",
+      "size_bytes": 2832727,
+      "put_seconds": 11.816,
+      "upload_started": "2026-11-26T19:25:46+00:00",
+      "upload_completed": "2026-11-26T19:25:59+00:00",
+      "status": "ready",
+      "duration_seconds": 22,
+      "job_started": "2026-11-26T19:26:11.502345Z",
+      "job_finished": "2026-11-26T19:26:24.241065Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 1659818,
+      "job_seconds": 12.739,
+      "realtime_factor": 0.579
+    },
+    "commons:File:Alexander Mountain and Stone Canyon Fires (CIRA 2024-07-31 - nolabels).webm": {
+      "video_id": "3ca154b0-0c91-4092-aa9a-0a1be3613cf7",
+      "size_bytes": 9862195,
+      "put_seconds": 39.932,
+      "upload_started": "2026-11-26T19:25:59+00:00",
+      "upload_completed": "2026-11-26T19:26:40+00:00",
+      "status": "ready",
+      "duration_seconds": 20,
+      "job_started": "2026-11-26T19:26:39.85531Z",
+      "job_finished": "2026-11-26T19:27:10.210908Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 8438722,
+      "job_seconds": 30.356,
+      "realtime_factor": 1.518
+    },
+    "commons:File:Mountain Fire Burns Northwest of Los Angeles (CIRA 2024-11-07 - labels).webm": {
+      "video_id": "74979f80-dc54-4850-8eea-6b601e763166",
+      "size_bytes": 3789178,
+      "put_seconds": 15.69,
+      "upload_started": "2026-11-26T19:26:40+00:00",
+      "upload_completed": "2026-11-26T19:26:56+00:00",
+      "status": "ready",
+      "duration_seconds": 9,
+      "job_started": "2026-11-26T19:27:10.233696Z",
+      "job_finished": "2026-11-26T19:27:26.353349Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 3183434,
+      "job_seconds": 16.12,
+      "realtime_factor": 1.791
+    },
+    "pixabay:52170": {
+      "video_id": "1121bff8-09ec-4c6d-be56-30dfe66fa34e",
+      "size_bytes": 16150707,
+      "put_seconds": 65.347,
+      "upload_started": "2026-11-26T19:26:56+00:00",
+      "upload_completed": "2026-11-26T19:28:03+00:00",
+      "status": "ready",
+      "duration_seconds": 47,
+      "job_started": "2026-11-26T19:28:03.088046Z",
+      "job_finished": "2026-11-26T19:28:58.100747Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 19298790,
+      "job_seconds": 55.013,
+      "realtime_factor": 1.17
+    },
+    "pixabay:52161": {
+      "video_id": "882cc1a9-0667-470c-b2b0-ec56fc6d120f",
+      "size_bytes": 2680928,
+      "put_seconds": 11.134,
+      "upload_started": "2026-11-26T19:28:03+00:00",
+      "upload_completed": "2026-11-26T19:28:15+00:00",
+      "status": "ready",
+      "duration_seconds": 11,
+      "job_started": "2026-11-26T19:28:58.140732Z",
+      "job_finished": "2026-11-26T19:29:07.067086Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 1830398,
+      "job_seconds": 8.926,
+      "realtime_factor": 0.811
+    },
+    "pixabay:106963": {
+      "video_id": "28e39b58-2db0-4294-a879-e13a8e9b3854",
+      "size_bytes": 5217467,
+      "put_seconds": 21.475,
+      "upload_started": "2026-11-26T19:28:15+00:00",
+      "upload_completed": "2026-11-26T19:28:37+00:00",
+      "status": "ready",
+      "duration_seconds": 25,
+      "job_started": "2026-11-26T19:29:48.072967Z",
+      "job_finished": "2026-11-26T19:30:12.800081Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 3628616,
+      "job_seconds": 24.727,
+      "realtime_factor": 0.989
+    },
+    "pixabay:107336": {
+      "video_id": "a55aaf0f-c022-4b6b-93b9-fedbaddfcdaf",
+      "size_bytes": 5913276,
+      "put_seconds": 24.211,
+      "upload_started": "2026-11-26T19:28:37+00:00",
+      "upload_completed": "2026-11-26T19:29:03+00:00",
+      "status": "ready",
+      "duration_seconds": 39,
+      "job_started": "2026-11-26T19:29:07.07922Z",
+      "job_finished": "2026-11-26T19:29:38.475497Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 4101936,
+      "job_seconds": 31.396,
+      "realtime_factor": 0.805
+    },
+    "pixabay:24105": {
+      "video_id": "c86587e1-a20c-42cd-acd2-346b4ae45350",
+      "size_bytes": 4592943,
+      "put_seconds": 19.101,
+      "upload_started": "2026-11-26T19:29:03+00:00",
+      "upload_completed": "2026-11-26T19:29:23+00:00",
+      "status": "ready",
+      "duration_seconds": 29,
+      "job_started": "2026-11-26T19:30:32.685515Z",
+      "job_finished": "2026-11-26T19:30:47.254157Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 3716788,
+      "job_seconds": 14.569,
+      "realtime_factor": 0.502
+    },
+    "pixabay:17869": {
+      "video_id": "2eac9a4f-43f4-4c65-aeeb-98112372c46a",
+      "size_bytes": 1377421,
+      "put_seconds": 6.041,
+      "upload_started": "2026-11-26T19:29:23+00:00",
+      "upload_completed": "2026-11-26T19:29:30+00:00",
+      "status": "ready",
+      "duration_seconds": 20,
+      "job_started": "2026-11-26T19:29:38.497389Z",
+      "job_finished": "2026-11-26T19:29:48.060105Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 1376314,
+      "job_seconds": 9.563,
+      "realtime_factor": 0.478
+    },
+    "pixabay:71457": {
+      "video_id": "c0726434-6f07-4fb2-ae6b-b6d6f52d28d3",
+      "size_bytes": 4884058,
+      "put_seconds": 20.147,
+      "upload_started": "2026-11-26T19:29:30+00:00",
+      "upload_completed": "2026-11-26T19:29:51+00:00",
+      "status": "ready",
+      "duration_seconds": 31,
+      "job_started": "2026-11-26T19:30:12.815798Z",
+      "job_finished": "2026-11-26T19:30:32.664843Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 4222758,
+      "job_seconds": 19.849,
+      "realtime_factor": 0.64
+    },
+    "pixabay:23263": {
+      "video_id": "57c21d59-a6c7-4584-9c42-de6291df837a",
+      "size_bytes": 8659731,
+      "put_seconds": 36.327,
+      "upload_started": "2026-11-26T19:29:51+00:00",
+      "upload_completed": "2026-11-26T19:30:28+00:00",
+      "status": "ready",
+      "duration_seconds": 33,
+      "job_started": "2026-11-26T19:31:00.517857Z",
+      "job_finished": "2026-11-26T19:31:25.135902Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 6810766,
+      "job_seconds": 24.618,
+      "realtime_factor": 0.746
+    },
+    "pixabay:72763": {
+      "video_id": "efa8b4aa-9e3f-479d-b47e-0ed21081f0de",
+      "size_bytes": 2883839,
+      "put_seconds": 12.383,
+      "upload_started": "2026-11-26T19:30:28+00:00",
+      "upload_completed": "2026-11-26T19:30:41+00:00",
+      "status": "ready",
+      "duration_seconds": 21,
+      "job_started": "2026-11-26T19:30:47.287266Z",
+      "job_finished": "2026-11-26T19:31:00.482655Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 2322894,
+      "job_seconds": 13.195,
+      "realtime_factor": 0.628
+    },
+    "commons:File:Otehake River - Hot pools - Video 1 (June 2025).webm": {
+      "video_id": "50f9ab0a-a9ff-4b1b-8946-6606b74fc1df",
+      "size_bytes": 8127128,
+      "put_seconds": 32.444,
+      "upload_started": "2026-11-26T19:30:41+00:00",
+      "upload_completed": "2026-11-26T19:31:15+00:00",
+      "status": "ready",
+      "duration_seconds": 11,
+      "job_started": "2026-11-26T19:31:25.246956Z",
+      "job_finished": "2026-11-26T19:31:55.748166Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 4222134,
+      "job_seconds": 30.501,
+      "realtime_factor": 2.773
+    },
+    "commons:File:River Bank-Closeup.webm": {
+      "video_id": "5fd84337-37e2-424d-97b6-83566431c8cf",
+      "size_bytes": 5702964,
+      "put_seconds": 23.638,
+      "upload_started": "2026-11-26T19:31:15+00:00",
+      "upload_completed": "2026-11-26T19:31:39+00:00",
+      "status": "ready",
+      "duration_seconds": 11,
+      "job_started": "2026-11-26T19:31:55.775963Z",
+      "job_finished": "2026-11-26T19:32:22.691748Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 6591310,
+      "job_seconds": 26.916,
+      "realtime_factor": 2.447
+    },
+    "commons:File:Smith River Falls Recreation Site (34664512116).webm": {
+      "video_id": "0036fce6-624d-43c9-bae8-cad0707d0474",
+      "size_bytes": 11087037,
+      "put_seconds": 45.808,
+      "upload_started": "2026-11-26T19:31:40+00:00",
+      "upload_completed": "2026-11-26T19:32:26+00:00",
+      "status": "ready",
+      "duration_seconds": 27,
+      "job_started": "2026-11-26T19:32:26.459009Z",
+      "job_finished": "2026-11-26T19:33:03.85106Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 13190860,
+      "job_seconds": 37.392,
+      "realtime_factor": 1.385
+    },
+    "commons:File:Troops Passing Over Mooder River (John Bennett-Stanford, 1899).webm": {
+      "video_id": "9fd3ee88-2aa2-406b-b4fc-cf5c992d9a33",
+      "size_bytes": 16240918,
+      "put_seconds": 67.615,
+      "upload_started": "2026-11-26T19:32:26+00:00",
+      "upload_completed": "2026-11-26T19:33:35+00:00",
+      "status": "ready",
+      "duration_seconds": 42,
+      "job_started": "2026-11-26T19:33:35.103364Z",
+      "job_finished": "2026-11-26T19:34:25.428951Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 19721916,
+      "job_seconds": 50.326,
+      "realtime_factor": 1.198
+    },
+    "commons:File:Lightning storm over Colorado, USA.ogg": {
+      "video_id": "d0043cf4-c85c-498d-877c-d34edd6df836",
+      "size_bytes": 7425357,
+      "put_seconds": 30.657,
+      "upload_started": "2026-11-26T19:33:35+00:00",
+      "upload_completed": "2026-11-26T19:34:06+00:00",
+      "status": "ready",
+      "duration_seconds": 25,
+      "job_started": "2026-11-26T19:34:25.457136Z",
+      "job_finished": "2026-11-26T19:34:59.634447Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 5368180,
+      "job_seconds": 34.177,
+      "realtime_factor": 1.367
+    },
+    "commons:File:Clouds Flow Over Gulf and Atlantic (CIRA 2026-02-01 - nolabels).webm": {
+      "video_id": "6e70d51c-de95-40b3-ba73-833ba91af3dd",
+      "size_bytes": 7705091,
+      "put_seconds": 32.1,
+      "upload_started": "2026-11-26T19:34:07+00:00",
+      "upload_completed": "2026-11-26T19:34:40+00:00",
+      "status": "ready",
+      "duration_seconds": 15,
+      "job_started": "2026-11-26T19:34:59.663458Z",
+      "job_finished": "2026-11-26T19:35:26.070794Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 8475508,
+      "job_seconds": 26.407,
+      "realtime_factor": 1.76
+    },
+    "commons:File:Bilbao-nieve-01.webm": {
+      "video_id": "3115f2ba-2937-4a8f-9d9d-215f777f8792",
+      "size_bytes": 14356824,
+      "put_seconds": 58.06,
+      "upload_started": "2026-11-26T19:34:40+00:00",
+      "upload_completed": "2026-11-26T19:35:39+00:00",
+      "status": "ready",
+      "duration_seconds": 22,
+      "job_started": "2026-11-26T19:35:38.801785Z",
+      "job_finished": "2026-11-26T19:36:53.451512Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 10653362,
+      "job_seconds": 74.65,
+      "realtime_factor": 3.393
+    },
+    "commons:File:GranVia-2020 01 09-11.webm": {
+      "video_id": "cb741fb7-4ec7-4b9d-a501-d0bccd467da5",
+      "size_bytes": 49035277,
+      "put_seconds": 193.309,
+      "upload_started": "2026-11-26T19:35:39+00:00",
+      "upload_completed": "2026-11-26T19:38:53+00:00",
+      "status": "ready",
+      "duration_seconds": 11,
+      "job_started": "2026-11-26T19:38:53.285148Z",
+      "job_finished": "2026-11-26T19:39:48.585088Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 6589806,
+      "job_seconds": 55.3,
+      "realtime_factor": 5.027
+    },
+    "commons:File:GranVia-2020 01 09-12.webm": {
+      "video_id": "0450694b-97ee-4fb6-80e6-a13d56c2a9ac",
+      "size_bytes": 33786051,
+      "put_seconds": 134.868,
+      "upload_started": "2026-11-26T19:38:53+00:00",
+      "upload_completed": "2026-11-26T19:41:09+00:00",
+      "status": "ready",
+      "duration_seconds": 9,
+      "job_started": "2026-11-26T19:41:09.145381Z",
+      "job_finished": "2026-11-26T19:41:54.792221Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 5388110,
+      "job_seconds": 45.647,
+      "realtime_factor": 5.072
+    },
+    "commons:File:Artemis II - Sunrise (KSC-20260324-MH-GEB01-0001-Artemis II Sunrise Timelapse-M18703).webm": {
+      "video_id": "725852b7-c005-47de-a546-cd11689b36e2",
+      "size_bytes": 19910231,
+      "put_seconds": 77.431,
+      "upload_started": "2026-11-26T19:41:09+00:00",
+      "upload_completed": "2026-11-26T19:42:27+00:00",
+      "status": "ready",
+      "duration_seconds": 34,
+      "job_started": "2026-11-26T19:42:27.634635Z",
+      "job_finished": "2026-11-26T19:43:29.015217Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 6733122,
+      "job_seconds": 61.381,
+      "realtime_factor": 1.805
+    },
+    "commons:File:Artemis II Rollout (KSC-20260117-MH-DNS01-0001-Artemis II Rollout Timelapse LC 39 Press Site-M18870).webm": {
+      "video_id": "0a76756f-a853-4f32-b1be-3f3804bd0045",
+      "size_bytes": 6028230,
+      "put_seconds": 17.099,
+      "upload_started": "2026-11-26T19:42:27+00:00",
+      "upload_completed": "2026-11-26T19:42:45+00:00",
+      "status": "ready",
+      "duration_seconds": 12,
+      "job_started": "2026-11-26T19:44:31.70327Z",
+      "job_finished": "2026-11-26T19:44:49.314893Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 3940008,
+      "job_seconds": 17.612,
+      "realtime_factor": 1.468
+    },
+    "commons:File:Artemis II Rollout for Launch - Timelapse - LC 39 Press Site (KSC-20260320-MH-JBS01-0001-Artemis II Rollout Timelapse Press Site-M19827).webm": {
+      "video_id": "a6ecb493-2962-4625-8a7d-e11bc26298cc",
+      "size_bytes": 7949924,
+      "put_seconds": 18.107,
+      "upload_started": "2026-11-26T19:42:45+00:00",
+      "upload_completed": "2026-11-26T19:43:04+00:00",
+      "status": "ready",
+      "duration_seconds": 53,
+      "job_started": "2026-11-26T19:43:29.047012Z",
+      "job_finished": "2026-11-26T19:44:31.658962Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 3477524,
+      "job_seconds": 62.612,
+      "realtime_factor": 1.181
+    },
+    "commons:File:Sunset timelapse on the beach in Libreville, Gabon.webm": {
+      "video_id": "56fd0ab5-41b3-4eb9-bd70-30ef8e0d3a18",
+      "size_bytes": 7488730,
+      "put_seconds": 17.03,
+      "upload_started": "2026-11-26T19:44:50+00:00",
+      "upload_completed": "2026-11-26T19:45:08+00:00",
+      "status": "ready",
+      "duration_seconds": 15,
+      "job_started": "2026-11-26T19:45:08.469301Z",
+      "job_finished": "2026-11-26T19:45:32.560249Z",
+      "attempts": 1,
+      "renditions": [
+        "360p",
+        "720p"
+      ],
+      "hls_bytes": 5401144,
+      "job_seconds": 24.091,
+      "realtime_factor": 1.606
+    }
+  }
+}

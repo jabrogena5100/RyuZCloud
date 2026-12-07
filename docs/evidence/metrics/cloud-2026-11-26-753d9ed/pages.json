@@ -1,0 +1,329 @@
+{
+  "base": "https://ryuzcloud.com",
+  "runs": 3,
+  "date": "2026-11-26T19:48:21.701Z",
+  "watch_id": "56fd0ab5-41b3-4eb9-bd70-30ef8e0d3a18",
+  "skipped": [],
+  "result": {
+    "home": {
+      "totalBytes": {
+        "median": 373091,
+        "min": 373091,
+        "max": 373091
+      },
+      "jsBytes": {
+        "median": 138168,
+        "min": 138168,
+        "max": 138168
+      },
+      "cssBytes": {
+        "median": 8345,
+        "min": 8345,
+        "max": 8345
+      },
+      "imgBytes": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "requests": {
+        "median": 69,
+        "min": 69,
+        "max": 69
+      },
+      "dcl": {
+        "median": 572,
+        "min": 352,
+        "max": 578
+      },
+      "load": {
+        "median": 780,
+        "min": 703,
+        "max": 806
+      },
+      "overflow_390": 0,
+      "overflow_820": 0,
+      "overflow_1440": 0
+    },
+    "login": {
+      "totalBytes": {
+        "median": 316669,
+        "min": 316669,
+        "max": 316669
+      },
+      "jsBytes": {
+        "median": 129436,
+        "min": 129436,
+        "max": 129436
+      },
+      "cssBytes": {
+        "median": 8345,
+        "min": 8345,
+        "max": 8345
+      },
+      "imgBytes": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "requests": {
+        "median": 40,
+        "min": 40,
+        "max": 40
+      },
+      "dcl": {
+        "median": 559,
+        "min": 531,
+        "max": 602
+      },
+      "load": {
+        "median": 718,
+        "min": 701,
+        "max": 777
+      },
+      "overflow_390": 0,
+      "overflow_820": 0,
+      "overflow_1440": 0
+    },
+    "register": {
+      "totalBytes": {
+        "median": 317069,
+        "min": 317069,
+        "max": 317069
+      },
+      "jsBytes": {
+        "median": 129436,
+        "min": 129436,
+        "max": 129436
+      },
+      "cssBytes": {
+        "median": 8345,
+        "min": 8345,
+        "max": 8345
+      },
+      "imgBytes": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "requests": {
+        "median": 41,
+        "min": 41,
+        "max": 41
+      },
+      "dcl": {
+        "median": 571,
+        "min": 481,
+        "max": 618
+      },
+      "load": {
+        "median": 747,
+        "min": 725,
+        "max": 815
+      },
+      "overflow_390": 0,
+      "overflow_820": 0,
+      "overflow_1440": 0
+    },
+    "upload": {
+      "totalBytes": {
+        "median": 302348,
+        "min": 302348,
+        "max": 302348
+      },
+      "jsBytes": {
+        "median": 138168,
+        "min": 138168,
+        "max": 138168
+      },
+      "cssBytes": {
+        "median": 8345,
+        "min": 8345,
+        "max": 8345
+      },
+      "imgBytes": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "requests": {
+        "median": 21,
+        "min": 21,
+        "max": 21
+      },
+      "dcl": {
+        "median": 334,
+        "min": 330,
+        "max": 489
+      },
+      "load": {
+        "median": 677,
+        "min": 669,
+        "max": 682
+      },
+      "overflow_390": 0,
+      "overflow_820": 0,
+      "overflow_1440": 0
+    },
+    "studio": {
+      "totalBytes": {
+        "median": 308790,
+        "min": 308790,
+        "max": 308790
+      },
+      "jsBytes": {
+        "median": 142803,
+        "min": 142803,
+        "max": 142803
+      },
+      "cssBytes": {
+        "median": 8345,
+        "min": 8345,
+        "max": 8345
+      },
+      "imgBytes": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "requests": {
+        "median": 23,
+        "min": 23,
+        "max": 23
+      },
+      "dcl": {
+        "median": 689,
+        "min": 561,
+        "max": 831
+      },
+      "load": {
+        "median": 795,
+        "min": 662,
+        "max": 968
+      },
+      "overflow_390": 0,
+      "overflow_820": 0,
+      "overflow_1440": 0
+    },
+    "watch": {
+      "totalBytes": {
+        "median": 323800,
+        "min": 323800,
+        "max": 323800
+      },
+      "jsBytes": {
+        "median": 145601,
+        "min": 145601,
+        "max": 145601
+      },
+      "cssBytes": {
+        "median": 8345,
+        "min": 8345,
+        "max": 8345
+      },
+      "imgBytes": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "requests": {
+        "median": 37,
+        "min": 37,
+        "max": 37
+      },
+      "dcl": {
+        "median": 687,
+        "min": 500,
+        "max": 740
+      },
+      "load": {
+        "median": 810,
+        "min": 666,
+        "max": 822
+      },
+      "overflow_390": 0,
+      "overflow_820": 0,
+      "overflow_1440": 0
+    },
+    "collections": {
+      "totalBytes": {
+        "median": 310776,
+        "min": 310776,
+        "max": 310776
+      },
+      "jsBytes": {
+        "median": 138168,
+        "min": 138168,
+        "max": 138168
+      },
+      "cssBytes": {
+        "median": 8345,
+        "min": 8345,
+        "max": 8345
+      },
+      "imgBytes": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "requests": {
+        "median": 36,
+        "min": 36,
+        "max": 36
+      },
+      "dcl": {
+        "median": 593,
+        "min": 346,
+        "max": 681
+      },
+      "load": {
+        "median": 761,
+        "min": 718,
+        "max": 771
+      },
+      "overflow_390": 0,
+      "overflow_820": 0,
+      "overflow_1440": 0
+    },
+    "credits": {
+      "totalBytes": {
+        "median": 305057,
+        "min": 305057,
+        "max": 305057
+      },
+      "jsBytes": {
+        "median": 138168,
+        "min": 138168,
+        "max": 138168
+      },
+      "cssBytes": {
+        "median": 8345,
+        "min": 8345,
+        "max": 8345
+      },
+      "imgBytes": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "requests": {
+        "median": 21,
+        "min": 21,
+        "max": 21
+      },
+      "dcl": {
+        "median": 631,
+        "min": 500,
+        "max": 651
+      },
+      "load": {
+        "median": 717,
+        "min": 636,
+        "max": 812
+      },
+      "overflow_390": 0,
+      "overflow_820": 0,
+      "overflow_1440": 0
+    }
+  }
+}
